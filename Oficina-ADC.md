@@ -69,6 +69,6 @@ Esta Wiki tem como objectivo a explicação de todas as funcionalidades da aplic
 
 ## **Trabalho realizado por:**
 
--André Madaleno 85270
--João Castanheira 85273
+- André Madaleno 85270
+- João Castanheira 85273
 - Daniel Jacinto 85223 
